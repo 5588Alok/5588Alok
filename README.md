@@ -59,7 +59,7 @@ I'm particularly interested in understanding how engineering concepts translate 
 - 🥇 **Local Impact Award** – NASA International Space Apps Challenge 2026, Lucknow.
 - 🏅 **8th Place** – NASA Space Apps Challenge 2026, Lucknow Local Event; nominated for global judging.
 - 🚀 **Best Design Award** – IN-SPACe Rocketry Competition.
-- ✈️ **Top 12 Semifinal Qualifier** – Boeing National Aeromodelling Competition 2026, North Zone, IIT Kanpur.
+- ✈️ **Top 10 Semifinal Qualifier** – Boeing National Aeromodelling Competition 2026, North Zone, IIT Kanpur.
 
 ---
 
@@ -92,16 +92,10 @@ I'm particularly interested in understanding how engineering concepts translate 
 - Orbital Mechanics
 - Aerospace Systems Design
 
-**Scientific Computing & Data**
-
-- Python-based Data Analysis
-- Remote Sensing
-- Machine Learning Fundamentals
-- Multi-Criteria Decision Making
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
 ### 1. TerraIntelligence – NASA Space Apps Challenge 2026
 
@@ -156,7 +150,7 @@ Research and engineering work involving ADS-B reception and atmospheric weather 
 
 Contributed to the study of nanosatellite architecture, subsystem selection, spacecraft design fundamentals and orbital mechanics during my first IIST research internship.
 
-### 5. Aerospace Aircraft Design – AeroX
+### 5. Aircraft Design – AeroX
 
 Worked as Team Lead on an aircraft design and development project for the Boeing National Aeromodelling Competition 2026.
 
@@ -192,15 +186,7 @@ Worked as Team Lead on an aircraft design and development project for the Boeing
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=5588Alok&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=5588Alok\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=5588Alok&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=5588Alok\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=5588Alok&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=5588Alok\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
+<p align="center">   <img src="https://streak-stats.demolab.com?user=5588Alok&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" /> </p>
 ---
 
 ## 🌌 Research Interests
@@ -219,15 +205,6 @@ Interested in research collaborations, aerospace engineering projects and intern
 
 ## 📫 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="mailto\:alokkush5588\@gmail.com">Email\</a> •
-&#x20; \<a href="[https://www.linkedin.com/in/alok-k-a9b2752b3/](https://www.linkedin.com/in/alok-k-a9b2752b3/)">LinkedIn\</a> •
-&#x20; \<a href="[https://github.com/5588Alok](https://github.com/5588Alok)">GitHub\</a> •
-&#x20; \<a href="[https://orcid.org/0009-0004-3771-9921](https://orcid.org/0009-0004-3771-9921)">ORCID\</a>
-\</p>
+<p align="center">   <a href="mailto:alokkush5588@gmail.com">     <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>   </a>   <a href="https://www.linkedin.com/in/alok-k-a9b2752b3/">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>   </a>   <a href="https://github.com/5588Alok">     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>   </a>   <a href="https://orcid.org/0009-0004-3771-9921">     <img src="https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/>   </a> </p>
 
----
-
-\<p align="center">
-&#x20; \<i>"Exploring engineering, building systems, and contributing to the future of aerospace technology."\</i>
-\</p>
+<p align="center">   <i>"Exploring engineering, building systems, and contributing to the future of aerospace technology."</i> </p>
