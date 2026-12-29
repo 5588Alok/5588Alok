@@ -2,7 +2,17 @@
 
 ### ECE Undergraduate | Avionics Engineering | Aerospace & Space Technology 🚀
 
-\<p align="left">   \<a href="[https://github.com/5588Alok](https://github.com/5588Alok)">     \<img src="[https://img.shields.io/badge/GitHub-5588Alok-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-5588Alok-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/alok-k-a9b2752b3/](https://www.linkedin.com/in/alok-k-a9b2752b3/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://orcid.org/0009-0004-3771-9921](https://orcid.org/0009-0004-3771-9921)">     \<img src="[https://img.shields.io/badge/ORCID-0009--0004--3771--9921-A6CE39?style=for-the-badge&logo=orcid](https://img.shields.io/badge/ORCID-0009--0004--3771--9921-A6CE39?style=for-the-badge\&logo=orcid)" />   \</a> \</p>
+<p align="left">
+  <a href="https://github.com/5588Alok">
+    <img src="https://img.shields.io/badge/GitHub-5588Alok-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/alok-k-a9b2752b3/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://orcid.org/0009-0004-3771-9921">
+    <img src="https://img.shields.io/badge/ORCID-0009--0004--3771--9921-A6CE39?style=for-the-badge&logo=orcid" alt="ORCID"/>
+  </a>
+</p>
 
 ---
 
