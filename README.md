@@ -26,11 +26,11 @@ Through academic projects, research internships and engineering competitions, I'
 
 I'm particularly interested in understanding how engineering concepts translate into practical aerospace applications.
 
-- 🎓 B.Tech ECE (Avionics) | Expected Graduation: 2028
-- 🛰️ Research exposure in nanosatellite systems and communication payloads at IIST.
-- 📡 Exploring antenna engineering, RF systems and microwave sensing.
-- 🌍 NASA Space Apps Challenge 2026 – Local Impact Award.
-- 💻 Interested in Python-based scientific computing and engineering applications.
+ - 🎓 B.Tech ECE (Avionics) | Expected Graduation: 2028
+ - 🛰️ Research exposure in nanosatellite systems and communication payloads at IIST.
+ - 📡 Exploring antenna engineering, RF systems and microwave sensing.
+ - 🌍 NASA Space Apps Challenge 2026 – Local Impact Award.
+ - 💻 Interested in Python-based scientific computing and engineering applications.
 
 ---
 
@@ -56,10 +56,10 @@ I'm particularly interested in understanding how engineering concepts translate 
 
 ## 🏆 Achievements & Recognition
 
-- 🥇 **Local Impact Award** – NASA International Space Apps Challenge 2026, Lucknow.
-- 🏅 **8th Place** – NASA Space Apps Challenge 2026, Lucknow Local Event; nominated for global judging.
-- 🚀 **Best Design Award** – IN-SPACe Rocketry Competition.
-- ✈️ **Top 10 Semifinal Qualifier** – Boeing National Aeromodelling Competition 2026, North Zone, IIT Kanpur.
+ - 🥇 **Local Impact Award** – NASA International Space Apps Challenge 2026, Lucknow.
+ - 🏅 **8th Place** – NASA Space Apps Challenge 2026, Lucknow Local Event; nominated for global judging.
+ - 🚀 **Best Design Award** – IN-SPACe Rocketry Competition.
+ - ✈️ **Top 10 Semifinal Qualifier** – Boeing National Aeromodelling Competition 2026, North Zone, IIT Kanpur.
 
 ---
 
@@ -182,12 +182,6 @@ Worked as Team Lead on an aircraft design and development project for the Boeing
 - Rocketry Workshop – Bharat Space Education Research Centre.
 - Aircraft Design Workshop – Bharat Space Education Research Centre.
 
----
-
-## 📊 GitHub Statistics
-
-<p align="center">   <img src="https://streak-stats.demolab.com?user=5588Alok&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" /> </p>
----
 
 ## 🌌 Research Interests
 
